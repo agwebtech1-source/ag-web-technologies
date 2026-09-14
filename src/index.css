@@ -1,0 +1,81 @@
+:root {
+  --ag-navy: #071a33;
+  --ag-blue: #0067c5;
+  --ag-cyan: #12bfe8;
+  --ag-teal: #00b8a9;
+  --ag-soft: #f5f8fc;
+  --ag-text: #0b172a;
+  --ag-text2: #526174;
+  --ag-border: #dce5ee;
+  --ag-grad: linear-gradient(135deg, #0067c5 0%, #12bfe8 50%, #00b8a9 100%);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.25rem;
+}
+
+body {
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: var(--ag-text);
+  background: #fff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ag-grad {
+  background-image: var(--ag-grad);
+}
+
+.ag-text-grad {
+  background-image: var(--ag-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.logo-core {
+  position: relative;
+  z-index: 2;
+}
+
+.orbit-system {
+  pointer-events: none;
+}
+
+.orbit-arc {
+  transform-origin: 200px 200px;
+  animation: ag-orbit 10s linear infinite;
+}
+
+@keyframes ag-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.field {
+  @apply w-full rounded-lg border border-ag-border bg-white px-3 py-2.5 text-sm text-ag-text outline-none transition;
+}
+
+.field:focus {
+  @apply border-ag-cyan ring-2 ring-ag-cyan/20;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .orbit-arc {
+    animation: none;
+    transform: rotate(-28deg);
+  }
+}
