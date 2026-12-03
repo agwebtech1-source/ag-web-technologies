@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
-import { ArrowRight, Menu, X } from "lucide-react";
+import { ArrowRight, LogIn, Menu, X } from "lucide-react";
 import BrandLogo from "./BrandLogo";
 import { NAV } from "../../data/site";
 import { scrollToId } from "../../lib/scroll";
+
+const LOGIN_URL = "https://42a30cb7.arthglo-reports.pages.dev/ArthgloUat#2026";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -56,6 +58,13 @@ export default function Header() {
 
         <div className="flex items-center gap-2">
           <a
+            href={LOGIN_URL}
+            className="inline-flex items-center gap-1 rounded-full border border-ag-border px-3 py-2 text-sm font-semibold text-ag-navy transition hover:-translate-y-px hover:border-ag-cyan sm:px-4"
+          >
+            <LogIn className="h-4 w-4" />
+            Login
+          </a>
+          <a
             href="#contact"
             onClick={(e) => {
               e.preventDefault();
@@ -94,6 +103,13 @@ export default function Header() {
                 {item.label}
               </a>
             ))}
+            <a
+              href={LOGIN_URL}
+              className="mt-2 inline-flex items-center justify-center gap-1 rounded-full border border-ag-border px-4 py-3 text-sm font-semibold text-ag-navy"
+            >
+              <LogIn className="h-4 w-4" />
+              Login
+            </a>
             <a
               href="#contact"
               className="ag-grad mt-2 mb-3 inline-flex items-center justify-center gap-1 rounded-full px-4 py-3 text-sm font-semibold text-white"
