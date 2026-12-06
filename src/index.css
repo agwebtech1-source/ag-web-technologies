@@ -17,14 +17,23 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 5.25rem;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
   font-family: Inter, "Segoe UI", sans-serif;
   color: var(--ag-text);
   background: #fff;
-  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+}
+
+/* iOS 12 Safari ignores the `inset` shorthand */
+.inset-0 {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
 }
 
 .ag-grad {

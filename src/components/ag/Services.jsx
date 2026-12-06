@@ -8,7 +8,7 @@ export default function Services() {
     <section id="services" className="bg-ag-soft py-16 lg:py-20">
       <div className="mx-auto max-w-6xl px-5 lg:px-8">
         <p className="font-mono text-[11px] font-semibold tracking-[0.18em] text-ag-blue">WHAT WE DO</p>
-        <h2 className="mt-3 max-w-xl text-[clamp(1.7rem,3.2vw,2.45rem)] font-extrabold leading-tight tracking-[-0.03em] text-ag-navy">
+        <h2 className="mt-3 max-w-xl text-3xl font-extrabold leading-tight tracking-[-0.03em] text-ag-navy sm:text-4xl">
           Technology Solutions Built Around Your <span className="ag-text-grad">Business</span>
         </h2>
         <p className="mt-4 max-w-2xl text-ag-text2">

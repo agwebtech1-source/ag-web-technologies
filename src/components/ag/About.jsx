@@ -4,7 +4,7 @@ export default function About() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 lg:grid-cols-2 lg:px-8">
         <div>
           <p className="font-mono text-[11px] font-semibold tracking-[0.18em] text-ag-blue">ABOUT AG</p>
-          <h2 className="mt-3 text-[clamp(1.7rem,3.2vw,2.45rem)] font-extrabold leading-tight tracking-[-0.03em] text-ag-navy">
+          <h2 className="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.03em] text-ag-navy sm:text-4xl">
             Technology That Moves
             <span className="block">
               Your Business <span className="ag-text-grad">Forward</span>

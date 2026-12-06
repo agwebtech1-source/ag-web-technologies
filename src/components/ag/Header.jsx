@@ -35,12 +35,12 @@ export default function Header() {
         scrolled ? "border-ag-border shadow-sm" : "border-transparent"
       }`}
     >
-      <div className="mx-auto flex h-[4.5rem] w-full max-w-6xl items-center justify-between gap-4 px-5 lg:px-8">
+      <div className="mx-auto flex h-[4.5rem] w-full max-w-6xl items-center justify-between gap-4 px-5 xl:px-8">
         <a href="#home" className="shrink-0" onClick={(e) => { e.preventDefault(); go("#home"); }} aria-label="AG Web Technologies home">
           <BrandLogo className="h-11 w-auto max-w-[10.5rem] sm:h-12" priority />
         </a>
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-7 xl:flex" aria-label="Primary">
           {NAV.map((item) => (
             <a
               key={item.href}
@@ -70,13 +70,13 @@ export default function Header() {
               e.preventDefault();
               go("#contact");
             }}
-            className="ag-grad hidden items-center gap-1 rounded-full px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:-translate-y-px hover:shadow-md sm:inline-flex"
+            className="ag-grad hidden items-center gap-1 rounded-full px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:-translate-y-px hover:shadow-md xl:inline-flex"
           >
             Let's Talk <ArrowRight className="h-4 w-4" />
           </a>
           <button
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-ag-border bg-ag-navy text-white lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-ag-border bg-ag-navy text-white xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -88,7 +88,7 @@ export default function Header() {
       </div>
 
       {open ? (
-        <div id="mobile-nav" className="border-t border-ag-border bg-white lg:hidden">
+        <div id="mobile-nav" className="border-t border-ag-border bg-white xl:hidden">
           <nav className="mx-auto flex max-w-6xl flex-col px-5 py-3" aria-label="Mobile">
             {NAV.map((item) => (
               <a

@@ -11,6 +11,7 @@ export default function Innovation() {
           backgroundImage:
             "linear-gradient(rgba(18,191,232,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(18,191,232,0.12) 1px, transparent 1px)",
           backgroundSize: "48px 48px",
+          WebkitMaskImage: "radial-gradient(ellipse at center, black 35%, transparent 75%)",
           maskImage: "radial-gradient(ellipse at center, black 35%, transparent 75%)",
         }}
         aria-hidden="true"
@@ -18,7 +19,7 @@ export default function Innovation() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 lg:grid-cols-2 lg:px-8">
         <div>
           <p className="font-mono text-[11px] font-semibold tracking-[0.18em] text-ag-cyan">INNOVATION</p>
-          <h2 className="mt-3 text-[clamp(1.7rem,3.2vw,2.45rem)] font-extrabold leading-tight tracking-[-0.03em]">
+          <h2 className="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.03em] sm:text-4xl">
             Ready for the <span className="ag-text-grad">Digital Future</span>
           </h2>
           <p className="mt-4 max-w-xl leading-7 text-slate-300">

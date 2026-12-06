@@ -11,7 +11,7 @@ export default function Hero() {
           <p className="font-mono text-[11px] font-semibold tracking-[0.18em] text-ag-blue">
             DIGITAL TECHNOLOGY • WEB • AI
           </p>
-          <h1 className="mt-4 text-[clamp(2.4rem,6vw,4.4rem)] font-extrabold leading-[1.05] tracking-[-0.04em] text-ag-navy">
+          <h1 className="mt-4 text-4xl font-extrabold leading-[1.05] tracking-[-0.04em] text-ag-navy sm:text-5xl lg:text-7xl">
             Build. Grow.
             <span className="ag-text-grad block">Transform.</span>
           </h1>

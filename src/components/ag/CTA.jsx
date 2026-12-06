@@ -14,7 +14,7 @@ export default function CTA() {
             </svg>
           </div>
           <div className="relative max-w-2xl">
-            <h2 className="text-[clamp(1.7rem,3vw,2.4rem)] font-extrabold tracking-[-0.03em]">
+            <h2 className="text-3xl font-extrabold tracking-[-0.03em] sm:text-4xl">
               Let's Build Something Better
             </h2>
             <p className="mt-4 font-medium">Have an idea, a business requirement, or a digital challenge?</p>
